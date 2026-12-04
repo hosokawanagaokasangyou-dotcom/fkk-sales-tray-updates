@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.2/FkkSalesTraySetup.exe",
-  "notes": "誤投入PDFの取り下げ機能を追加、出荷履歴の期間指定検索（過去5週間・過去3か月・今年・日付指定）を追加、起動時の自動強制更新に対応"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.3/FkkSalesTraySetup.exe",
+  "notes": "依頼書の納期変更に対応（同じ注文NOの依頼書をドロップした際に変更内容の確認ダイアログを表示し、4桁の数字入力で上書き適用・納期管理や出荷予定表を即時同期）"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.3/FkkSalesTraySetup.exe",
-  "notes": "依頼書の納期変更に対応（同じ注文NOの依頼書をドロップした際に変更内容の確認ダイアログを表示し、4桁の数字入力で上書き適用・納期管理や出荷予定表を即時同期）"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.4/FkkSalesTraySetup.exe",
+  "notes": "重複JSON（PDF無し残骸）が存在する場合にPDF付き正規ペアを優先表示するよう改善し、誤った「測定NG」表示を防止。検査成績書の公差表示へ本番測定実機の設定公差を自動反映"
 }

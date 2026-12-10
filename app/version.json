@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.6/FkkSalesTraySetup.exe",
-  "notes": "個票発行前の本人投入依頼に対する強いリマインダーの発火条件を「納期から5日超過後の6日目以降（6日以上遅れ）」へ変更しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.7/FkkSalesTraySetup.exe",
+  "notes": "自動更新時（およびアプリ内更新実行時）に、ダウンロード中からインストーラでの入れ替え・再起動完了まで、Windows 右下（タスクバー上）にフォーカスを奪わないプログレスカードを表示するようにしました。"
 }

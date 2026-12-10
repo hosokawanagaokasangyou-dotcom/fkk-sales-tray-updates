@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.4/FkkSalesTraySetup.exe",
-  "notes": "重複JSON（PDF無し残骸）が存在する場合にPDF付き正規ペアを優先表示するよう改善し、誤った「測定NG」表示を防止。検査成績書の公差表示へ本番測定実機の設定公差を自動反映"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.5/FkkSalesTraySetup.exe",
+  "notes": "個票発行前で納期を過ぎている本人投入の依頼に対し、常時最前面の強リマインダー画面・Criticalトースト・警告バナー・読み込み待ち一覧の納期超過バッジ・スヌーズ機能を追加しました。誤投入PDF取り下げの投入者本人限定および開発者パスワードによる代理・強制取り下げにも対応しました。"
 }

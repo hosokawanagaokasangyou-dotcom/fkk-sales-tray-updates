@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.7/FkkSalesTraySetup.exe",
-  "notes": "自動更新時（およびアプリ内更新実行時）に、ダウンロード中からインストーラでの入れ替え・再起動完了まで、Windows 右下（タスクバー上）にフォーカスを奪わないプログレスカードを表示するようにしました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.8/FkkSalesTraySetup.exe",
+  "notes": "分割出荷（加工中の先行出荷・完了後の分納・2回目以降の残数出荷・分割単位の取り消し／履歴表示）に対応し、検査成績書の視認性改善（測定位置図コンパクト化・分割回別出力）と、ヘッダ・使い方ガイド・トレイメニューへの動画マニュアル再生ボタン（基本操作・分割出荷）を追加しました。"
 }

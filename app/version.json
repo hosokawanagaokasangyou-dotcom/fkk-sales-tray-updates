@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.9/FkkSalesTraySetup.exe",
-  "notes": "大石工場（実機PCと255.255.255.0同一サブネット）の「清水」「片岡」「配送」（PCユーザー名部分一致）による検査成績書の共有確認と連動し、未確認時は出荷指示を出せないよう制御（旧ローカル確認バイパス撤廃）。分割出荷の一部確認済み対応・検査表確認ボタン・通知件数整合にも対応。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.10/FkkSalesTraySetup.exe",
+  "notes": "出荷指示済み（未出荷）・出荷履歴・出荷指示待ち・納期進捗管理の各一覧および詳細パネル・下部選択バーに「検査表確認」列・バッジを追加し、大石工場での確認有無・確認者・確認日時を一目で判別できるよう改善しました。"
 }

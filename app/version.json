@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.10/FkkSalesTraySetup.exe",
-  "notes": "出荷指示済み（未出荷）・出荷履歴・出荷指示待ち・納期進捗管理の各一覧および詳細パネル・下部選択バーに「検査表確認」列・バッジを追加し、大石工場での確認有無・確認者・確認日時を一目で判別できるよう改善しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.11/FkkSalesTraySetup.exe",
+  "notes": "検査成績書の工場側確認者に「大石第２」（全角・半角両対応）を追加し、「配送」を削除しました（確認対象: 清水・片岡・大石第２）。"
 }

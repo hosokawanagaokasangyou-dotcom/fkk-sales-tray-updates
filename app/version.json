@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "installer": "FkkSalesTraySetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.11/FkkSalesTraySetup.exe",
-  "notes": "検査成績書の工場側確認者に「大石第２」（全角・半角両対応）を追加し、「配送」を削除しました（確認対象: 清水・片岡・大石第２）。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-sales-tray-updates/releases/download/v1.0.12/FkkSalesTraySetup.exe",
+  "notes": "出荷指示の取り消しを「指示を出した本人」または「開発管理者（パスワード認証）」のみに制限し、誤操作防止のためランダムな4桁の確認数字入力を必須にしました。"
 }
